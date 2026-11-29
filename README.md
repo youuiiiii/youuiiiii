@@ -1,7 +1,6 @@
 # Richie Christian Tungadi
 
-Data & AI Engineer | Computer Science Graduate (S.Kom)  
-Python, SQL, PyTorch, RAG, and backend systems.
+Software Engineer | Computer Science Graduate (S.Kom)  
 
 - [LinkedIn](https://www.linkedin.com/in/richie-tungadi)
 - [ORCID](https://orcid.org/0009-0002-3830-2920)
