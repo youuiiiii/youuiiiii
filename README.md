@@ -10,7 +10,7 @@ Software Engineer | Computer Science Graduate (S.Kom)
 ## Projects
 
 ### AI & Machine Learning
-- **[Thesis-Project-Deploy-](https://github.com/youuiiiii/Thesis-Project-Deploy-)** — AI vs. human anime image classifier (PyTorch, ResNet-18, DCT/FFT, Streamlit).
+- **[anime-ai-detector](https://github.com/youuiiiii/anime-ai-detector)** — AI vs. human anime image classifier (PyTorch, ResNet-18, DCT/FFT, Streamlit).
 - **[Expert](https://github.com/youuiiiii/Expert)** — Rule-based expert system prototype in Python.
 
 ### Backend & Systems
