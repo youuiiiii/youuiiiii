@@ -1,6 +1,6 @@
 # Richie Christian Tungadi
 
-Data & AI Engineer | Full-Stack Software Developer (S.Kom., Computer Science)
+Software Engineer · Data & AI (S.Kom., Computer Science)
 
 Building Prefect ELT pipelines, RAG & knowledge graph workflows, PyTorch computer vision models, and TypeScript / Laravel backend systems.
 
@@ -25,6 +25,5 @@ Building Prefect ELT pipelines, RAG & knowledge graph workflows, PyTorch compute
 - **[Expert](https://github.com/youuiiiii/Expert)** — Rule-based expert system prototype in Python and Jupyter Notebook.
 
 ### Backend, Full-Stack & Mobile
-- **[Entropi-test](https://github.com/youuiiiii/Entropi-test)** — Immutable financial event-store and double-entry ledger system built with Fastify, TypeScript, Prisma, PostgreSQL, and Next.js.
 - **[mcp-project](https://github.com/youuiiiii/mcp-project)** — SIGAP cross-platform Expo & React Native app for community incident reporting and BMKG disaster monitoring with Firebase.
 - **[library](https://github.com/youuiiiii/library)** — Role-based Library REST API built with Laravel 11 and Sanctum token authentication.
