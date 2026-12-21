@@ -21,8 +21,6 @@ Building Prefect ELT pipelines, RAG & knowledge graph workflows, PyTorch compute
 
 ### Data & AI
 - **[anime-ai-detector](https://github.com/youuiiiii/anime-ai-detector)** — Undergraduate thesis: AI vs. human anime image classifier trained on 135,262 curated images using PyTorch ResNet-18 + 2D-DCT/FFT frequency fusion (97.54% accuracy, 96.57% macro F1) with a Streamlit inference app.
-- **[stellarium](https://github.com/youuiiiii/stellarium)** — Customized desktop AI agent fork of Hermes Agent with a 9Router process supervisor, Antigravity Pro integration, Spotify/MyAnimeList OAuth connectors, and desktop packaging.
-- **[Expert](https://github.com/youuiiiii/Expert)** — Rule-based expert system prototype in Python and Jupyter Notebook.
 
 ### Backend, Full-Stack & Mobile
 - **[mcp-project](https://github.com/youuiiiii/mcp-project)** — SIGAP cross-platform Expo & React Native app for community incident reporting and BMKG disaster monitoring with Firebase.
