@@ -20,8 +20,9 @@ Building Prefect ELT pipelines, RAG & knowledge graph workflows, PyTorch compute
 ## Featured Projects
 
 ### Data & AI
-- **[anime-ai-detector](https://github.com/youuiiiii/anime-ai-detector)** — Undergraduate thesis: AI vs. human anime image classifier trained on 135,262 curated images using PyTorch ResNet-18 + 2D-DCT/FFT frequency fusion (97.54% accuracy, 96.57% macro F1) with a Streamlit inference app.
+- **[thesis-anime-ai-detector](https://github.com/youuiiiii/thesis-anime-ai-detector)**: my undergraduate thesis. Tells AI-made anime art from art made by people. A PyTorch ResNet-18 that also looks at DCT or FFT frequencies, trained on images from a cleaned set of 135,262. The best version gets 97.75% right on average over three runs, with a demo in Streamlit.
+- **[course-inventory-restock](https://github.com/youuiiiii/course-inventory-restock)**: how much stock should a store keep? Compares tabu search with a simple rule and with the true best answer. Python, tests and CI.
 
 ### Backend, Full-Stack & Mobile
-- **[mcp-project](https://github.com/youuiiiii/mcp-project)** — SIGAP cross-platform Expo & React Native app for community incident reporting and BMKG disaster monitoring with Firebase.
-- **[library](https://github.com/youuiiiii/library)** — Role-based Library REST API built with Laravel 11 and Sanctum token authentication.
+- **[jobtest-order-ledger](https://github.com/youuiiiii/jobtest-order-ledger)**: order payments with a double-entry ledger, safe retries and a dashboard. Tested on a real PostgreSQL database. Fastify, TypeScript, Prisma and Next.js.
+- **[course-disaster-report-app](https://github.com/youuiiiii/course-disaster-report-app)**: SIGAP, a group project. Neighbors report floods and other incidents, next to live earthquake data from BMKG. Expo, React Native and Firebase.
