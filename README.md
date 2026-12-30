@@ -25,4 +25,4 @@ Building Prefect ELT pipelines, RAG & knowledge graph workflows, PyTorch compute
 
 ### Backend, Full-Stack & Mobile
 - **[jobtest-order-ledger](https://github.com/youuiiiii/jobtest-order-ledger)**: order payments with a double-entry ledger, safe retries, a dashboard and a check that finds differences. Tested on a real PostgreSQL database. Fastify, TypeScript, Prisma and Next.js.
-- **[course-disaster-report-app](https://github.com/youuiiiii/course-disaster-report-app)**: SIGAP, a course project I built on my own. Neighbors report floods and other incidents, next to live earthquake data from BMKG. Expo, React Native and Firebase.
+- **[course-disaster-report-app](https://github.com/youuiiiii/course-disaster-report-app)**: SIGAP, a university course project. Neighbors report floods and other incidents, next to live earthquake data from BMKG. Expo, React Native and Firebase.
